@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197167020309",
+    "project_id": "agilite-471206",
+    "storage_bucket": "agilite-471206.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197167020309:android:671f64a463851df891511c",
+        "android_client_info": {
+          "package_name": "com.example.agilite_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3iJx4ytTXlIPVChR6HNAQ30tmimRMFHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
